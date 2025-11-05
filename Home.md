@@ -1,4 +1,4 @@
-![alt](https://yt3.googleusercontent.com/2fKDTEa6FQ_3Zrpm8s0vvpNDTRVuRT0hkSTVj9A2sHtRkH9czzIyBHyNy8bnsdUOqYNbKNqlUA=w1707-fcrop64=1,00005a57ffffa5a8-k-c0xffffffff-no-nd-rj)
+![alt](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR60fgfK1NKFWcvKYCKKNSzLsD2-RTSqVek33i5BEdTeArFIuLPjAa973HO&s=10)
 
 **Это вики проекта**
 
