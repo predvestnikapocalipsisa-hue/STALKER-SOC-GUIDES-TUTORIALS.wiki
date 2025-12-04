@@ -8,5 +8,4 @@
 
 [Телеграмм канал проекта](https://t.me/chat_soc_moding)
 
-[Сайт со статьями]
-(https://sites.google.com/view/stsocmoding)
+[Сайт со статьями](https://sites.google.com/view/stsocmoding)
