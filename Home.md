@@ -6,6 +6,6 @@
 
 [Дискорд сервер проекта](https://discord.gg/BQbUBgEcAa)
 
-[Телеграмм канал проекта](https://t.me/chat_soc_moding)
+[Телеграмм чат проекта](https://t.me/+nIwAehu-AX8xMjRi)
 
 [Сайт со статьями](https://sites.google.com/view/stsocmoding)
